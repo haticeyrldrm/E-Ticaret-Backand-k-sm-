@@ -1,0 +1,15 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Digital_ECommerce-master",
+    "\\Digital_ECommerce-master\\Digital_Domain_Layer",
+    "\\Digital_ECommerce-master\\Digital_Domain_Layer\\Base",
+    "\\Digital_ECommerce-master\\Digital_Infrastructure_Layer",
+    "\\Digital_ECommerce-master\\Digital_Infrastructure_Layer\\Models",
+    "\\Digital_ECommerce-master\\Digital_Persistence_Layer",
+    "\\Digital_ECommerce-master\\Digital_Persistence_Layer\\AppDbContext",
+    "\\Digital_ECommerce-master\\Digital_Persistence_Layer\\MappingProfiles",
+    "\\Digital_ECommerce-master\\Digital_Persistence_Layer\\Repositories"
+  ],
+  "PreviewInSolutionExplorer": false
+}
